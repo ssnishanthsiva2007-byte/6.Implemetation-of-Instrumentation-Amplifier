@@ -45,6 +45,7 @@ The output of Instumentation amplifier is given by
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/dad57c5e-33d8-4182-a486-0a59fa78b960" />
 
 **OUTPUT GRAPH**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/86b8cc3f-902f-47a0-8cdb-582af98ecf7d" />
 
 **RESULT:**
 Thus a Instrumentation Amplifier was implemented using op-amp IC 741.
